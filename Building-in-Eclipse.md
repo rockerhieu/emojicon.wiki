@@ -16,4 +16,4 @@ If it complains that "/gen already exists but is not a source folder", right cli
 gen folder and then BuildPath/SourceFolder.
 
 ### Eclipse without Gradle support
-* Import the Emojicon project by doing `Import/Android/Existing Android Code into Workspace` then click `Browse`, point to directory `library/src/main` and import the project. Do the same to import the example project at directory `example/src/main`.
+* Import the Emojicon project by doing `Import/General/Existing Projects into Workspace` then click `Browse`, point to directory `library/src/main` and import the project. Do the same to import the example project at directory `example/src/main`.
